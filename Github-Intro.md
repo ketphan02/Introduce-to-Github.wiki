@@ -81,3 +81,5 @@ bạn có thể thay đổi master thành bất kì nhánh (branch(**)) nào b�
 Link dễ tham khảo hơn nếu đã nắm rõ các khái niệm: https://rogerdudler.github.io/git-guide/index.vi.html
 
 Xóa files trong github: https://help.github.com/en/github/managing-large-files/removing-files-from-a-repositorys-history
+
+Link fanpage NKSC: https://www.facebook.com/ptnksteam
