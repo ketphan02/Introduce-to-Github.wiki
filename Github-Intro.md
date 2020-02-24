@@ -42,7 +42,7 @@ git clone https://github.com/ketphan02/Introduce-to-Github
 
 ## Upload:
 ### Đơn giản hóa:
-Để hiểu được những khái niệm trên hoạt động thế nào, mình sẽ tạo ra 3 thư mục lớn liên kiết với nhau. Mình gọi 3 thư mục là A - B - C. Với A là thư mục trên github chúng ta thấy, C là thư mục đã clone về trên desktop của chúng ta, và B là thư mục trung gian nằm ở trên git. C chỉ đẩy được lên B, và B chỉ đẩy được lên A thôi mặc dù ta clone từ A xuống C.
+Để hiểu được những khái niệm phía dưới hoạt động thế nào, mình sẽ tạo ra 3 thư mục lớn liên kiết với nhau. Mình gọi 3 thư mục là A - B - C. Với A là thư mục trên github chúng ta thấy, C là thư mục đã clone về trên desktop của chúng ta, và B là thư mục trung gian nằm ở trên git. C chỉ đẩy được lên B, và B chỉ đẩy được lên A thôi mặc dù ta clone từ A xuống C.
 
 ### Add - commit - push:
 #### Add:
