@@ -69,10 +69,6 @@ bạn có thể thay đổi master thành bất kì nhánh (branch(**)) nào b�
 
 
 
-
-
-
-
 # Ghi chú và link tham khảo:
 (*) https://git-scm.com/downloads
 
